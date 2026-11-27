@@ -6,3 +6,6 @@ html:not(#z) .elementor [hidden]{display:none}
 #ccm-widget .ccm-widget--language-select option{background:#1c1f22;color:#f1f2f2}
 #ccm-widget .ccm-widget--language-switch{display:flex!important;align-items:center;gap:8px;width:auto!important}
 @media (max-width:767px){#ccm-widget .ccm-widget--language-switch{left:20px!important;right:auto!important}}
+
+/* Danke-Seite: "So geht es weiter" dunkel, damit es sich vom Footer abhebt */
+body.page-id-1327:not(#z) .elementor main > .section:nth-of-type(n) { background: var(--bg); }

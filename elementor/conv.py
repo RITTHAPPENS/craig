@@ -166,7 +166,8 @@ class Conv:
         self.in_form = True
         fid = self.cid(f, 'form')
         self.cfg[fid] = {'form-name': 'Projektanfrage',
-                         'actions-after-submit': ['email', 'collect-submissions'],
+                         'actions-after-submit': ['email', 'collect-submissions', 'redirect'],
+                         'redirect_url': 'https://bauservice-craig.de/danke/',
                          'email': {'to': ['info@bauservice-craig.de'],
                                    'subject': 'Neue Projektanfrage über bauservice-craig.de',
                                    'message': '[all-fields]', 'send-as': 'html',
